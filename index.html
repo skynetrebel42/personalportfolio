@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Minh Bui's selected work in applied AI, product discovery, and psychological research. Explore EcoGo and KeHE 4D."><title>Minh Bui · People, evidence, useful tools</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://minh-bui.vercel.app/">
+<meta property="og:title" content="Minh Bui | Applied AI &amp; Human Behavior">
+<meta property="og:description" content="Selected work in applied AI, psychological research, and community projects.">
+<meta property="og:image" content="https://minh-bui.vercel.app/assets/minh-bui-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="418">
+<meta property="og:image:alt" content="Minh Bui. AI, Psychology, Community. Science &amp; soul.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://minh-bui.vercel.app/assets/minh-bui-share.png">
+<meta name="twitter:image:alt" content="Minh Bui. AI, Psychology, Community. Science &amp; soul.">
+<style>
+:root{--paper:#f5f3eb;--ink:#193e34;--muted:#5e6861;--line:#d2d6c9;--lime:#d9ed99;--orange:#c55a35}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}a{color:inherit;text-underline-offset:5px}button,summary,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:6px}nav{max-width:1320px;margin:auto;padding:27px 48px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:900;font-size:32px;letter-spacing:-1.3px;line-height:1.1;text-decoration:none;white-space:nowrap}.brand span{color:var(--orange)}.navlinks{display:flex;align-items:center;gap:12px}
+.navlinks a{text-decoration:none}
+.navlinks .nav-button{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border:1px solid var(--ink);border-radius:4px;background:var(--ink);color:var(--paper);font-size:16px;font-weight:700;text-align:center;line-height:1.2}
+.navlinks .nav-button:hover,.navlinks .nav-button:focus-visible{background:var(--lime);color:var(--ink)}
+.navlinks .nav-contact{margin-left:6px;font-size:13px;white-space:nowrap}
+.navlinks .nav-contact:hover{text-decoration:underline}main{max-width:1320px;margin:auto}.hero{padding:76px 48px 58px;display:grid;grid-template-columns:1.25fr .8fr;gap:65px;align-items:center}.eyebrow{font:11px/1.5 monospace;text-transform:uppercase;letter-spacing:2px;display:flex;gap:12px;align-items:center}.dot{width:7px;height:7px;background:var(--orange);border-radius:50%;display:inline-block}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(54px,6.2vw,83px);letter-spacing:-4px;line-height:1.06;margin:25px 0}h1 em{font-weight:400;color:#6a7d48}p{margin:0 0 20px}.intro{max-width:540px;color:var(--muted);font-size:18px;line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin-top:29px}.button{display:inline-flex;align-items:center;gap:35px;background:var(--ink);color:var(--paper);padding:13px 21px;border-radius:3px;text-decoration:none;font-size:13px}.textlink{font-size:13px}.hero-art{position:relative;aspect-ratio:1/1.05;background:#e8ecdf;border:1px solid #d8decd;border-radius:50% 50% 3px 3px;display:flex;align-items:center;justify-content:center;overflow:hidden}.hero-art svg{width:100%;height:100%}.art-caption{position:absolute;bottom:23px;left:27px;right:27px;display:flex;justify-content:space-between;font:10px monospace;letter-spacing:1px}.strip{margin:0 48px;border-block:1px solid var(--line);display:flex;justify-content:space-between;padding:20px 0;gap:20px;font:11px monospace;text-transform:uppercase;letter-spacing:1px}.strip b{font-weight:400;color:var(--muted)}section{padding:85px 48px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px;gap:30px}h2{font:400 clamp(36px,4vw,52px)/1.12 Georgia,serif;letter-spacing:-1.8px;margin:10px 0 0}.section-note{font-size:13px;color:var(--muted);max-width:260px}h3{font:400 32px/1.2 Georgia,serif;letter-spacing:-.8px;margin:15px 0}.project-copy>p{color:var(--muted);font-size:15px}details{border-top:1px solid var(--line);margin-top:20px;padding-top:13px}summary{cursor:pointer;font-size:13px;font-weight:bold;list-style:none;display:flex;justify-content:space-between}summary:after{content:'+';font-size:20px;line-height:1}details[open] summary:after{content:'−'}.detail-body{padding:20px 0 0;font-size:14px;color:var(--muted)}.detail-body strong{color:var(--ink)}.research{background:#e9eade;border-block:1px solid var(--line)}.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px}.about-copy{font-size:18px;color:var(--muted)}.method{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.method div{border-top:1px solid var(--line);padding-top:15px}.method b{display:block;font-size:14px;margin:7px 0}.method p{font-size:13px;color:var(--muted)}.method small{font:11px monospace;color:var(--orange)}.contact{background:var(--ink);color:var(--paper);padding:55px 48px;display:flex;justify-content:space-between;align-items:center;gap:35px}.contact h2{font-size:43px}.contact p{color:#bccbc0;margin:16px 0 0;max-width:560px}.contact .button{background:var(--lime);color:var(--ink);white-space:nowrap}footer{max-width:1320px;margin:auto;padding:25px 48px;display:flex;justify-content:space-between;font:11px monospace;color:var(--muted);gap:20px}.skip{position:absolute;top:-70px;left:15px;padding:10px;background:white;z-index:4}.skip:focus{top:10px}@media(max-width:850px){nav{padding:22px 25px}.hero{padding:50px 25px;gap:35px;grid-template-columns:1.2fr .8fr}h1{font-size:58px;letter-spacing:-2.8px}.strip{margin:0 25px;font-size:9px;flex-wrap:wrap}section{padding:60px 25px}.about-layout{gap:40px}.contact{padding:40px 25px}footer{padding:25px}}@media(max-width:620px){.hero{grid-template-columns:1fr}.hero-art{aspect-ratio:1.4;max-height:330px;border-radius:120px 120px 3px 3px}.hero-art svg{max-height:340px}h1{font-size:61px}.intro{font-size:16px}.section-head{display:block}.section-note{margin-top:20px;max-width:none}.about-layout{grid-template-columns:1fr}.about-layout{gap:25px}.contact{display:block}.contact .button{margin-top:25px}.method{gap:15px}.strip{line-height:1.8}.strip b{display:none}footer{font-size:10px}.art-caption{font-size:9px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.collaborate{border-top:1px solid var(--line);background:#eeecdf}.peer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.peer-grid article{border-top:1px solid #c5cbb9;padding-top:22px}.peer-number{font:11px monospace;color:var(--orange)}.peer-grid h3{font-size:26px}.peer-grid p{color:var(--muted);font-size:14px}.collab-bottom{display:flex;gap:35px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:24px;margin-top:15px}.collab-bottom p{max-width:660px;color:var(--muted);font-size:14px;margin:0}.collab-bottom a{white-space:nowrap}@media(max-width:850px){nav{flex-wrap:wrap;gap:18px}.navlinks{width:100%}.navlinks .nav-contact{display:none}.peer-grid{gap:20px}}@media(max-width:620px){.navlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.navlinks .nav-button{padding-inline:8px}.peer-grid{grid-template-columns:1fr;gap:18px}.collab-bottom{display:block}.collab-bottom a{display:inline-block;margin-top:17px}}
+.portrait{margin:30px 0 0;max-width:360px}.portrait img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid var(--line)}.portrait figcaption{font:10px/1.6 monospace;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-top:12px}@media(max-width:620px){.portrait{max-width:290px;margin-top:25px}}
+.portrait-frame{position:relative;overflow:hidden;border-radius:3px;background:#050505}.portrait-frame::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 22% 30% at 5% 6%,rgba(0,0,0,.98) 0%,rgba(0,0,0,.94) 48%,rgba(0,0,0,.7) 70%,transparent 100%),radial-gradient(ellipse at 53% 52%,transparent 35%,rgba(0,0,0,.08) 55%,rgba(0,0,0,.48) 80%,rgba(0,0,0,.78) 100%)}
+@media(max-width:620px){.brand{font-size:29px}}
+</style>
+<link rel="stylesheet" href="work.css">
+<style>
+  #work .work-copy > details > summary {
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+  }
+
+  #work .work-copy > details > summary::after,
+  #work .work-copy > details[open] > summary::after {
+    content: "";
+    width: 11px;
+    height: 11px;
+    flex: none;
+    margin-block-start: -3px;
+    color: #a9482b;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  #work .work-copy > details[open] > summary::after {
+    transform: rotate(225deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #work .work-copy > details > summary::after,
+    #work .work-copy > details[open] > summary::after {
+      transition: none;
+    }
+  }
+</style>
+<style>
+  @media (max-width: 620px) {
+    #about .method {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    #about .method > .method-revealed {
+      animation: method-reveal 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    #about .method > .method-revealed:nth-child(2) { animation-delay: 65ms; }
+    #about .method > .method-revealed:nth-child(3) { animation-delay: 130ms; }
+  }
+
+  @keyframes method-reveal {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+<style>
+.footer-settings {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  align-self: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--ink);
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  font: 21px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.footer-settings:hover { border-color: var(--line); }
+#portfolio-settings {
+  position: fixed;
+  inset: auto;
+  inset-block-end: min(7vh, 48px);
+  inset-inline-end: max(16px, calc((100vw - 1224px) / 2));
+  width: min(350px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  margin: 0;
+  padding: 20px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px #0003;
+}
+#portfolio-settings::backdrop { background: #15132166; }
+.settings-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.settings-heading h2 { margin: 0; font-size: 25px; line-height: 1.2; }
+.settings-close {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: inherit;
+  font-size: 21px;
+  cursor: pointer;
+}
+.settings-themes { margin: 12px 0; padding: 8px 0 0; border: 0; min-width: 0; }
+.settings-themes legend { padding: 0; font-weight: 700; }
+.settings-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.settings-option:hover { background: color-mix(in srgb, var(--ink) 9%, var(--paper)); }
+.settings-option input { margin: 0; accent-color: var(--orange); width: 17px; height: 17px; }
+.settings-option input:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.settings-party { border-top: 1px solid var(--line); padding-top: 8px; }
+.settings-party p { margin: 0 8px 0 35px; font-size: 13px; color: var(--muted); }
+
+@font-face {
+  font-family: "Portfolio Pixel";
+  src: url("data:font/woff;base64,d09GRgABAAAAAAWUAAoAAAAAFwQAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAABZAAAAC4AAABgRQBE0mNtYXAAAAGoAAAASgAAAFIBRgEPZ2x5ZgAAAjQAAAJEAAASEDEVPKloZWFkAAAA9AAAADYAAAA2L57x5mhoZWEAAAEsAAAAHwAAACQFSAIoaG10eAAAAZQAAAAUAAAAQAMgAMhsb2NhAAAB9AAAAEAAAABATIJQ+21heHAAAAFMAAAAGAAAACAANABSbmFtZQAABHgAAACUAAABR2NUysBwb3N0AAAFDAAAAIcAAAFQ0euNywABAAAAAQAAQuYewF8PPPUAAwPoAAAAAOdKVyUAAAAA50pXJQAAAAAB9AK8AAAAAwACAAAAAAAAeJxjYGRgYA76n8XAwBTBwMCQwviFASiCAhgBV7sDdQB4nGNgZGBgkGcIYBBhAAEmBjQAAA1CAId4nGNgZopgnMDAysDCQBgwInPsgQBIKTBUMQf9z2JgYA5imIamXoGBAQDOYQVYAAB4nGOKYMAEKVjEMMEJkDoALEgB63icY2BgYGJgYGAGYhEgyQimWRjsgDQXAwdQjolBgUGPIYqh6v9/oJgCgw6DI0Pi////fzMw/D/wfwFYBwcDBMgyyDHIAABtnQxOAAAAAAAAAGcA1QEdAYMB4gIvApQC9wM2A3cDygQJBHEE1AUyBYcF6QZOBp8G3gc4B4gH8Ag/CH0IzgjOCNkI6gkIeJy1Vz1OwzAU/tKqqgSFUkrFwIAqBgYqoSqqOjAwMDAwsHKAHKBH6YE4gA/Qo3SusJO4fXH9814iXNmunMj+3uf38wW30C3b937RxxCXGGOKezzgEU94xgtekWONN7zjA5/AdJXPlnUf6D535qXTfe+YudDtsCmyRXEY1WO5NGos6bH3U7AbcCey5gvfwISBWPLcb9n5isSw0rgrhm2N+7Foh06feRDbC7AtjQ5Cz+HwHJoT/J6PQn672uIyzVn3MK/N4vNP0F+z0LdG7UfJQSjlNZRdDIq8bQwWFv/JQTZiijERWFIyzfHlaIb0enWnDAmNWw/ZNmhF4wbcvOH6idlSHTdXSUr1eXEOo6cPah+wHCpyur5QVRx2SQCSSJk7Z9Kzh551cmeq8jADSFWzqt2RFTRpniaM22nkGNpSHLXIhdS3bZxabnLP/4i/l9fpTp00QevIXQbQUwtjlihigeoauTdsK5IaLZWZSsjxCrtJ+hHFPmZib6XFaJXy6q6CjVXoK1yeXd+hvhXk+ug3JotIitV/6DL3uTf3hfkXJsCjJWy/CaleqnRnq1MdialfiXrkZeqY5qK9On5H9k+kalFccbPAWTaIK21ZNgDvK0aCN7fspRAqzkdNl+qXins39mm0hTNAcxJXv9Z8W16p1gno04rdUupsJNUNuIiiS+I6Ro6LpWoxBB2qEkcbO+pL1b80Loowg9LDQmv2PmDsNhugV2r4hX5mcGNdn3zaHgPzPNtnW2KZ14rydc3a6cw/xRwiRHichYxBCoMwEEVfVCztot21u5ID1F6iFwjeIIsogUBAFFx5k961ow3UunEWP29ePgOcmFDMo7gsOU/GQbYv59y4Ji5WXApV8quKo5g7r8QZZ2zinCcxcbHikgdvE7u+icFHbfzoQu3aIdhuY/VWL7ZKFiMnO3oaeQNeUovzjDjZa8mWQciy19W77V+3+u9+AIGIOR54nH3ON3JCURAF0d94kPBW2C3Ag8GE2J0QqIqAkOUT0DGTnGz6Zrns+y2yjBx5ChQpUaZClRo//FKnQZMWbTp06dFnwJARf4yZMGXGnEX5+f+6PzYrTbrWjYZudad7PehRT3rWi1719jGWaj/sh/2wH/bDftgP+2E/7Cf/JnvJHenyBrzsT9QA") format("woff");
+  font-display: swap;
+}
+
+#portfolio-settings {
+  font-family: "Portfolio Pixel", monospace;
+  font-size: 14px;
+  line-height: 1.55;
+  text-transform: uppercase;
+}
+
+#portfolio-settings :is(h2, button, legend, label, p) {
+  font-family: inherit;
+  font-weight: 400;
+  letter-spacing: .045em;
+}
+
+.settings-heading h2 { font-size: 21px; }
+.settings-close { font-size: 19px; line-height: 1; }
+.settings-party p { font-size: 12px; }
+
+:root[data-portfolio-theme="psychedelic"] {
+  color-scheme: dark;
+  --paper: #211336;
+  --ink: #fff0ff;
+  --muted: #e8cce9;
+  --line: #ad76c4;
+  --lime: #99fff1;
+  --orange: #ff9ee1;
+  --theme-surface: #241337ed;
+  --theme-strong: #29183f;
+  --theme-dark: #1f112f;
+  --theme-on-dark: #fce8ff;
+  --theme-wash:
+    radial-gradient(ellipse at 77% 14%, #1b777f 0%, transparent 48%),
+    radial-gradient(ellipse at 16% 39%, #982d88 0%, transparent 54%),
+    radial-gradient(ellipse at 65% 100%, #17686b 0%, transparent 52%),
+    linear-gradient(132deg, #48206e 4%, #2c1248 47%, #102d43 89%);
+  --iridescent-edge: linear-gradient(108deg, #ff9ee1, #bf9cff 31%, #83fff1 63%, #d7f7a1 82%, #ff9ee1);
+}
+:root[data-portfolio-theme="matrix"] {
+  color-scheme: dark;
+  --paper: #000301;
+  --ink: #62ff60;
+  --muted: #a0f7a1;
+  --line: #328443;
+  --lime: #48ff68;
+  --orange: #a7ff7e;
+  --theme-surface: #030b04;
+  --theme-strong: #010703;
+  --theme-dark: #000301;
+  --theme-on-dark: #92ff95;
+  --theme-wash: repeating-linear-gradient(0deg, #000301 0 3px, #020704 3px 4px);
+}
+[data-portfolio-theme] body { background: var(--theme-wash); }
+[data-portfolio-theme] :is(.research, .collaborate, .hero-art, .registration-flow) {
+  background: var(--theme-strong);
+  border-color: var(--line);
+}
+[data-portfolio-theme] :is(.eco-proof, .work-card, .flow-step, .flow-branches > div, .work-copy > .work-result, .email-example, .team-study) {
+  background: var(--theme-surface);
+  border-color: var(--line);
+}
+[data-portfolio-theme] :is(.kehe-chart, .study-method, .contact) {
+  color: var(--theme-on-dark);
+  background: var(--theme-dark);
+  border: 1px solid var(--line);
+}
+[data-portfolio-theme] :is(.contact p, .kehe-chart figcaption) { color: var(--theme-on-dark); }
+[data-portfolio-theme] :is(h1 em, .flow-step small, .flow-waitlist) { color: var(--muted); }
+[data-portfolio-theme] :is(.peer-grid article, .flow-staff, .study-method li, .research-project) { border-color: var(--line); }
+[data-portfolio-theme] .flow-step > span { background: var(--ink); color: var(--paper); }
+[data-portfolio-theme] .button:hover { background: var(--orange); color: var(--paper); }
+[data-portfolio-theme] .contact .button { background: var(--lime); color: var(--theme-dark); }
+[data-portfolio-theme="psychedelic"] :is(.hero-art, .research, .collaborate) {
+  background: linear-gradient(140deg, #2d143f, #211336 58%, #15323d);
+}
+[data-portfolio-theme="psychedelic"] :is(.hero-art, .work-card, .team-study, #portfolio-settings) {
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, #2d1542, #221336 65%, #18313e) padding-box,
+              var(--iridescent-edge) border-box;
+}
+[data-portfolio-theme="psychedelic"] :is(.button, .contact .button) {
+  color: #231038;
+  background: var(--iridescent-edge);
+  border-color: transparent;
+}
+[data-portfolio-theme="psychedelic"] .button:hover {
+  color: #231038;
+  background: #ffc0ed;
+}
+[data-portfolio-theme="psychedelic"] a:not(.button) { text-decoration-color: #ff9ee1; }
+[data-portfolio-theme="psychedelic"] .portrait-frame::after {
+  background: linear-gradient(132deg, #eb38a5c9 4%, #a53dedbf 32%, #18e8eec2 64%, #b7fc83b5 88%);
+  mix-blend-mode: color;
+}
+[data-portfolio-theme="psychedelic"] :is(.hero-art svg, .eco-media img, .kehe-chart img) {
+  filter: hue-rotate(45deg) saturate(1.45);
+}
+[data-portfolio-theme="matrix"] :is(.portrait-frame img, .hero-art svg, .eco-media img, .kehe-chart img) {
+  filter: grayscale(1) sepia(1) hue-rotate(65deg) saturate(2.7) contrast(1.2);
+}
+[data-portfolio-theme="matrix"] .contact .button,
+[data-portfolio-theme="matrix"] .button { color: var(--paper); }
+[data-portfolio-theme="matrix"] :is(h1, h2, h3, .brand, summary, .work-links a) { font-weight: 800; }
+[data-portfolio-theme="matrix"] :is(h1, h2, h3, .brand) { text-shadow: 0 0 11px #38ff6547; }
+[data-portfolio-theme="matrix"] :is(.hero-art, .work-card, .team-study, #portfolio-settings) {
+  box-shadow: 0 0 0 1px #22bf4533, 0 0 24px #32ff5a12;
+}
+[data-portfolio-theme="matrix"] .portrait-frame::after {
+  background: repeating-linear-gradient(0deg, transparent 0 3px, #00190366 3px 4px),
+    radial-gradient(ellipse at center, transparent 52%, #000b02 98%);
+}
+[data-portfolio-theme="matrix"] footer { font-family: monospace; }
+
+.party-burst {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.party-particle {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 7px;
+  height: 10px;
+  background: var(--particle-color);
+}
+.party-particle.laser {
+  width: 58px;
+  height: 2px;
+  border-radius: 2px;
+  transform-origin: 0 50%;
+  box-shadow: 0 0 6px var(--particle-color);
+}
+@media (max-width: 480px) {
+  footer { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 16px; }
+  footer span:nth-child(2) { grid-row: 2; }
+  .footer-settings { grid-column: 2; grid-row: 2; }
+}
+</style>
+<style>
+  .floating-home {
+    position: fixed;
+    inset-inline-start: max(14px, env(safe-area-inset-left));
+    inset-block-end: max(14px, env(safe-area-inset-bottom));
+    z-index: 10;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    box-shadow: 0 3px 10px #0002;
+    font: 700 13px/1 system-ui, sans-serif;
+    text-decoration: none;
+  }
+
+  .floating-home:hover {
+    background: var(--lime);
+    color: var(--ink);
+  }
+
+  [data-portfolio-theme] .floating-home:hover {
+    color: var(--paper);
+  }
+
+  .floating-home-arrow { font-size: 12px; }
+
+  .floating-home[hidden] { display: none; }
+</style>
+</head><body><a class="skip" href="#main">Skip to content</a><nav aria-label="Main navigation"><a class="brand" href="#">Minh Bui<span>.</span></a><div class="navlinks"><a href="#work" class="nav-item nav-work"><span class="nav-wide">Selected Work</span><span class="nav-narrow">Work</span></a><a href="#research" class="nav-item">Research</a><a href="#about" class="nav-item">About</a></div></nav><main id="main"><header class="hero"><div><div class="eyebrow"><span class="dot"></span> Applied AI · Psychological science</div><h1>Understand people.<br>Question systems.<br><em>Build useful solutions.</em></h1><p class="intro">I'm Minh, a UC Irvine student building with AI at the intersection of psychology, research, and community needs. I turn messy questions into practical tools, with evidence to guide the work and people to give it purpose.</p><div class="actions"><a class="button" href="#work">Explore my work</a><a class="textlink" href="#research">My approach research</a></div></div><div class="hero-art" role="img" aria-label="Overlapping fields of people, evidence, and tools represent the intersection of Minh's work"><svg viewBox="0 0 440 465" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#cdd5c1" stroke-width=".5"/></pattern></defs><rect width="440" height="465" fill="url(#grid)"/><circle cx="169" cy="192" r="105" fill="#dae79f" fill-opacity=".6" stroke="#77905d"/><circle cx="270" cy="192" r="105" fill="#d3dfcc" fill-opacity=".5" stroke="#77905d"/><circle cx="220" cy="279" r="105" fill="#cedbbd" fill-opacity=".5" stroke="#77905d"/><g font-family="Georgia,serif" font-size="23" fill="#193e34"><text x="106" y="182">People</text><text x="267" y="182">Evidence</text><text x="196" y="329">Tools</text></g><circle cx="220" cy="223" r="9" fill="#c55a35"/><path d="M220 213V192M220 233V254M210 223H189M230 223H251" stroke="#c55a35"/><text x="220" y="55" text-anchor="middle" fill="#627258" font-family="monospace" font-size="10" letter-spacing="2">A PRACTICE AT THE INTERSECTION</text></svg><div class="art-caption"><span>SCIENCE &amp; SOUL.</span><span>01 / MB</span></div></div></header><div class="strip"><span>Psychological Science + Sociology <b>/ UC Irvine</b></span><span>Product discovery</span><span>AI-assisted implementation</span><span>Research & evaluation</span></div>
+
+<section id="work">
+  <div class="section-head work-heading"><h2>Selected work</h2></div>
+  <article class="work-feature" aria-labelledby="ecogo-title">
+    <div class="eco-media">
+      <img class="eco-cover" src="assets/ecogo-cover.png" alt="EcoGo mascot with a magnifying glass. Scan. Learn. Decide." width="800" height="419">
+      <figure class="eco-proof">
+        <a class="eco-screen" href="assets/ecogo-evidence.jpg" target="_blank" rel="noopener" aria-label="Open full EcoGo app screenshot">
+          <img src="assets/ecogo-evidence.jpg" alt="EcoGo ingredient finding expanded to show IARC and WHO/JECFA sources" width="390" height="844" loading="lazy">
+        </a>
+        <figcaption>
+          <strong>Inside an EcoGo finding</strong>
+          <p>The ingredient, the source, and context for reading it.</p>
+          <a href="assets/ecogo-evidence.jpg" target="_blank" rel="noopener">View app screenshot</a>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="work-copy">
+      <div class="eyebrow">Live web app · Ongoing development</div>
+      <h3 id="ecogo-title">EcoGo</h3>
+        <p class="work-lede">I used to spend 15–30 minutes in the grocery aisle looking up products. I tried giving each one a Smart Score, then compared how other apps rated products and dropped it. Now EcoGo shows which ingredient triggered a flag and lets the shopper open the source.</p>
+        <div class="work-links">
+        <a class="button" href="https://skynetrebel42.github.io/ecogo/" target="_blank" rel="noopener noreferrer">Try EcoGo</a>
+        <a href="https://github.com/skynetrebel42/ecogo" target="_blank" rel="noopener noreferrer">View source</a>
+      </div>
+        <details>
+          <summary>Read more about EcoGo</summary>
+          <div class="detail-body">
+            <h4>Why I dropped the score</h4>
+            <p>My first Figma mockup combined health, ingredient safety, and sustainability into one number. I couldn’t explain why I’d weighted those things the way I had. I set a rule for the new build. A shopper should be able to see exactly what triggered a flag and check the source themselves. I directed Claude Code’s implementation and reviewed the results against that rule.</p>
+            <h4>How a scan works</h4>
+            <ul><li><strong>Find the product.</strong> EcoGo checks its catalog and a copy of USDA FoodData Central’s branded foods stored in Supabase. Open Food Facts covers additional barcodes.</li><li><strong>Read the label.</strong> PaddleOCR reads label photos on the device, with Tesseract.js as a fallback. Shoppers can opt into OCR.space for help with a hard-to-read photo.</li><li><strong>Show the evidence.</strong> Ingredient rules surface findings linked to sources such as IARC assessments, EU regulations, and U.S. FDA materials.</li><li><strong>Add a missing product.</strong> The shopper reviews the scanned text before sending it. EcoGo uses Cloudflare Turnstile for human verification and a Supabase Edge Function to send the contribution to Open Food Facts.</li></ul>
+            <h4>What I checked</h4>
+            <p>I reviewed flags against their sources. The project’s tests compare the featured products’ flags with hand-reviewed results, and a script checks the quoted passages against the linked source pages.</p>
+          </div>
+        </details>
+    </div>
+  </article>
+  <div class="work-grid">
+    <article class="work-card" aria-labelledby="kehe-title">
+      <figure class="kehe-chart">
+        <img src="assets/kehe-sample-chart.png" alt="Illustrative chart: actual demand drops at period five while the forecast stays high" width="1080" height="487" loading="lazy">
+        <figcaption>Illustrative data · Forecast vs. actual demand</figcaption>
+      </figure>
+      <div class="work-copy">
+        <div class="eyebrow">AI Lab partner brief · Prototype</div>
+        <h3 id="kehe-title">KeHE 4D</h3>
+        <p class="work-lede">KeHE’s workbook showed forecasts staying off after demand shifted. I sketched a dashboard that let planners see which explanations the data supported and what still needed checking. On the workbook used to tune the rule, the adjustment reduced over-forecast excess for two brands and increased it for the third.</p>
+        <div class="work-links">
+          <a class="button" href="https://skynetrebel42.github.io/KeHe-4D-datatool_ver001/" target="_blank" rel="noopener noreferrer">Explore the prototype</a>
+          <a href="https://github.com/skynetrebel42/KeHe-4D-datatool_ver001" target="_blank" rel="noopener noreferrer">View source</a>
+        </div>
+        <details>
+          <summary>Read more about KeHE</summary>
+          <div class="detail-body">
+            <h4>Where the forecast drifted</h4>
+            <p>The partner brief asked why slow-moving surplus was building up. The spreadsheet showed when demand shifted and how long the forecast stayed off. I used that gap as the starting point for a demand planner’s investigation.</p>
+            <h4>What I built from the workbook</h4>
+            <p>I sketched the brand view on paper, with a forecast chart and tabs for seasonality, trends, and anomalies. I used the workbook and partner notes to label explanations as documented, inferred, or still open. The brands’ identities were guesses, so a Google Trends search could have made a coincidence look like a cause. I left that source out and gave the planner specific questions to follow up on.</p>
+            <h4>How I checked the prototype</h4>
+            <p>The workbook supplied the historical data. Claude helped build the web dashboard and run calculations. I directed the analyst workflow, asked for the rule’s parameters to be fixed, and checked that the documentation matched the implementation. The result above came from the same workbook we used to tune the rule.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+    <article class="work-card" aria-labelledby="airtable-title">
+      <figure class="registration-flow">
+        <figcaption>Five automations across the workshop workflow</figcaption>
+        <div class="flow-steps flow-intake">
+          <div class="flow-step"><span aria-hidden="true">1</span><div><strong>Create registration</strong><small>Signup form triggers a confirmation email.</small></div></div>
+          <div class="flow-step"><span aria-hidden="true">2</span><div><strong>Check capacity</strong><small>Compare registrations with workshop capacity.</small></div></div>
+        </div>
+        <div class="flow-branches">
+          <div>
+            <p>Space available</p>
+            <div class="flow-step"><span aria-hidden="true">3</span><div><strong>Send reminders</strong><small>A daily run sends due emails.</small></div></div>
+          </div>
+          <div>
+            <p>Workshop full</p>
+            <div class="flow-waitlist">Email waitlist notice</div>
+          </div>
+        </div>
+        <div class="flow-staff">
+          <p>Staff record a cancellation or attendance</p>
+          <div class="flow-steps">
+            <div class="flow-step"><span aria-hidden="true">4</span><div><strong>Sync cancellation</strong><small>Update registration status.</small></div></div>
+            <div class="flow-step"><span aria-hidden="true">5</span><div><strong>Send follow-up</strong><small>Share a survey and resources matched to signup interests.</small></div></div>
+          </div>
+        </div>
+      </figure>
+      <div class="work-copy">
+        <div class="eyebrow">AI Lab partner brief · Airtable prototype</div>
+        <h3 id="airtable-title">Workshop registration</h3>
+        <p class="work-lede">I tested my Airtable registration workflow by signing up myself. The follow-up email arrived with a long survey URL and raw database labels. I revised it so attendees could find the feedback form quickly and see resources grouped by what they’d asked to learn.</p>
+        <details>
+          <summary>Read more about the workflow</summary>
+          <div class="detail-body">
+            <h4>What staff needed</h4>
+            <p>Incomplete paper signups made it hard to count RSVPs and reach people. I asked for a name and email to reserve a seat and added a question about what attendees wanted to learn. I kept attendance and cancellation decisions with staff.</p>
+            <h4>How the workflow ran</h4>
+            <p>Airtable handled five automations covering registration, capacity checks, reminders, cancellation updates, and follow-up. Staff marked attendance, which triggered an email with the survey and resources matched to the attendee’s interests. I set the requirements, and Claude helped configure the workflow.</p>
+            <h4>What the inbox test changed</h4>
+            <p>I signed up with my own address using sample data. The first email listed each resource under raw Airtable field names and showed the survey as a long URL. I grouped resources by topic and turned the URL into a clearly labeled feedback link. A scheduled reminder also appeared in the run log.</p>
+            <aside class="email-example" aria-label="Adapted excerpt from the updated test email">
+              <div class="eyebrow">Updated test email · Adapted excerpt</div>
+              <h4>Building Credit &amp; Managing Debt</h4>
+              <p>Thanks for attending the August workshop. We’d love to hear how it went. The feedback form takes about two minutes.</p>
+              <p><strong>Resources based on your signup interests</strong></p>
+              <ul><li>Managing credit card debt</li><li>Building or repairing credit</li></ul>
+            </aside>
+          </div>
+        </details>
+      </div>
+    </article>
+  </div>
+</section>
+<section id="research" class="research">
+  <div class="section-head research-heading"><h2>Research</h2></div>
+  <article class="team-study" aria-labelledby="team-title">
+    <div class="team-main">
+      <div class="eyebrow">UCI · Technology and Mental Health Lab</div>
+      <h3 id="team-title">What counts as human support in digital CBT?</h3>
+      <p>I used our team’s coding protocol to extract how studies described human support in digital cognitive behavioral interventions. I also contributed to the synthesis and co-authored a poster presented at SDMH 2026.</p>
+      <a class="button" href="https://sdmh2026.oa-event.com/schedule" target="_blank" rel="noopener noreferrer">View conference program</a>
+      <details>
+        <summary>Poster citation</summary>
+        <div class="detail-body">
+          <p>Guzek, I., Bouchard, I., Arteaga, L., Bui, M., Wang, S., Eikey, E., &amp; Schueller, S. M. (2026, June). <em>Human support or just a human label? An updated systematic review to define and operationalize human support in digital cognitive behavioral interventions</em> [Poster presentation]. Society for Digital Mental Health Virtual Conference.</p>
+          <p>Listed under Tuesday, June 16, Poster Session 2.</p>
+        </div>
+      </details>
+    </div>
+    <div class="study-method">
+      <p class="study-count"><strong>60+</strong> articles coded</p>
+      <h4>What I extracted</h4>
+      <ul>
+        <li>Type of support</li>
+        <li>Level of support</li>
+        <li>Duration</li>
+        <li>Frequency</li>
+      </ul>
+    </div>
+  </article>
+  <div class="research-projects">
+    <article class="research-project">
+      <div class="eyebrow">Volunteer · Since fall 2025</div>
+      <h3>UCLA Project ReConnect</h3>
+      <p class="research-affiliation">In partnership with the Ecological Medicine Society</p>
+      <p>I built and expanded a professional contact database and researched potential collaborators to support interview outreach and research partnerships in ecological medicine.</p>
+      <a class="research-project-link" href="https://reconnect.ucla.edu/" target="_blank" rel="noopener noreferrer">Explore Project ReConnect</a>
+    </article>
+    <article class="research-project">
+      <div class="eyebrow">UCLA CIRC · Summer 2023</div>
+      <h3>Diabetes care coordination</h3>
+      <p>I helped refine the methods and interpret results for a study comparing a national care coordination program with usual care for patients with diabetes who had complex care needs and high healthcare costs. Measures included A1c testing, kidney screening, and retinal exams.</p>
+      <details>
+        <summary>2023 symposium presentation</summary>
+        <div class="detail-body">
+          <p><em>The Effect of a National Care Coordination Program on Processes of Care for High Cost, High Need Patients with Diabetes.</em> Presented by Minh Bui at the UCLA CIRC Symposium on August 16, 2023. Research mentor: Dr. Obidiugwu K. Duru.</p>
+          <p>I presented the comparison and explained that the study found no statistically significant differences on the diabetes care measures we evaluated.</p>
+        </div>
+      </details>
+    </article>
+  </div>
+</section>
+<section id="about"><div class="about-layout"><div><div class="eyebrow">03 / My story</div><h2>Science to make sense.<br>Soul to give it purpose.</h2><figure class="portrait"><div class="portrait-frame"><img src="assets/minh-bui-portrait.jpg" alt="Black-and-white portrait of Minh Bui" width="1743" height="2048" loading="lazy" decoding="async"></div><figcaption>Minh Bui · UC Irvine</figcaption></figure></div><div class="about-copy"><p>I've always tried to find the pattern in the noise: why people respond differently, where systems get in their way, and how apparently separate ideas connect. Studying psychology gave those questions structure. Building with AI gives me another way to act on them.</p><p>Before building AI tools, I worked with neurodiverse young people and their families as a behavior technician. At L.A. Care, I helped families navigate benefits and Regional Center services.</p><p>Those experiences shape the questions I bring to a build: What is someone trying to do? Where are they getting stuck? What would make the next step clearer?</p><p>I study Psychological Science and Sociology at UC Irvine. I'm pursuing applied AI and agentic programming work where I can keep learning, build alongside others, and help community-serving organizations turn good intentions into useful tools.</p></div></div><div class="method"><div><small>01 / INVESTIGATE</small><b>Find the actual bottleneck.</b><p>Use conversations, source material, and data to understand what needs to change.</p></div><div><small>02 / BUILD</small><b>Direct the implementation.</b><p>Define requirements and workflows, then work with AI to turn decisions into a prototype.</p></div><div><small>03 / EXAMINE</small><b>Make the limits visible.</b><p>Test the result, document what fails, and separate an encouraging test from a proven outcome.</p></div></div></section><section id="collaborate" class="collaborate"><div class="section-head"><div><div class="eyebrow">04 / For fellow Anteaters &amp; collaborators</div><h2>Have a good idea?<br>Let's give it a first version.</h2></div><p class="section-note">Met me at a campus event or club? Here's where we can pick up the conversation.</p></div><div class="peer-grid"><article><span class="peer-number">01</span><h3>A place for your work.</h3><p>A personal portfolio, club landing page, or project showcase that helps people understand what you're doing.</p></article><article><span class="peer-number">02</span><h3>Less repetitive work.</h3><p>A signup, reminder, or follow-up workflow. We can start by mapping the steps that take too much of your time.</p></article><article><span class="peer-number">03</span><h3>An idea you can try.</h3><p>A small prototype to explore a problem, gather feedback, and work out what deserves to be built next.</p></article></div><div class="collab-bottom"><p>Tell me who it's for, what feels difficult now, and what a useful first version would do. We can work out a realistic scope together.</p><a class="textlink" href="https://www.linkedin.com/in/minhbui-psychster/" target="_blank" rel="noopener noreferrer">Bring me your idea ↗</a></div></section><section id="contact" class="contact"><div><div class="eyebrow">Let's connect</div><h2>Looking for someone<br>who can connect the dots?</h2><p>I bring direct-service experience, research habits, and hands-on AI building to problems that matter to people. Let's talk about the work your team needs to move forward.</p></div><a class="button" href="https://www.linkedin.com/in/minhbui-psychster/" target="_blank" rel="noopener noreferrer">Talk about an opportunity <span>↗</span></a></section></main><footer><span>© 2026 Minh Bui</span><span>People · Evidence · Useful tools</span><a href="#">Back to top ↑</a><button type="button" class="footer-settings" aria-label="Open settings" aria-haspopup="dialog" hidden><span aria-hidden="true">⚙</span></button></footer>
+<dialog id="portfolio-settings" aria-labelledby="portfolio-settings-title">
+  <div class="settings-controls">
+    <div class="settings-heading">
+      <h2 id="portfolio-settings-title">Settings</h2>
+      <button type="button" class="settings-close" aria-label="Close settings" autofocus>X</button>
+    </div>
+    <fieldset class="settings-themes">
+      <legend>Color scheme</legend>
+      <label class="settings-option"><input type="radio" name="portfolio-theme" value="original" checked> Original</label>
+      <label class="settings-option"><input type="radio" name="portfolio-theme" value="psychedelic"> Psychedelic</label>
+      <label class="settings-option"><input type="radio" name="portfolio-theme" value="matrix"> Matrix</label>
+    </fieldset>
+    <div class="settings-party">
+      <label class="settings-option"><input id="portfolio-party" type="checkbox" aria-describedby="portfolio-party-description"> Party mode</label>
+      <p id="portfolio-party-description">Adds confetti, laser streaks, and a quick sound when you click.</p>
+    </div>
+  </div>
+</dialog>
+<script>
+  if ('IntersectionObserver' in window) {
+    const methodObserver = new IntersectionObserver((entries, observer) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('method-revealed');
+          observer.unobserve(entry.target);
+        }
+      }
+    });
+
+    document.querySelectorAll('#about .method > div').forEach(step => {
+      methodObserver.observe(step);
+    });
+  }
+</script>
+<script>
+const portfolioSettings = document.querySelector('#portfolio-settings');
+const settingsButton = document.querySelector('.footer-settings');
+const partyToggle = document.querySelector('#portfolio-party');
+
+if (typeof portfolioSettings.showModal === 'function') {
+  settingsButton.hidden = false;
+  settingsButton.addEventListener('click', () => portfolioSettings.showModal());
+  portfolioSettings.querySelector('.settings-close').addEventListener('click', () => portfolioSettings.close());
+  portfolioSettings.addEventListener('close', () => settingsButton.focus({ preventScroll: true }));
+  portfolioSettings.addEventListener('click', event => {
+    if (event.target !== portfolioSettings) return;
+    const bounds = portfolioSettings.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right ||
+        event.clientY < bounds.top || event.clientY > bounds.bottom) {
+      portfolioSettings.close();
+    }
+  });
+
+  portfolioSettings.addEventListener('change', ({ target }) => {
+    if (target.name !== 'portfolio-theme') return;
+    if (target.value === 'original') {
+      delete document.documentElement.dataset.portfolioTheme;
+    } else {
+      document.documentElement.dataset.portfolioTheme = target.value;
+    }
+  });
+
+  document.addEventListener('click', playPartyEffect);
+}
+
+let partyAudio;
+let lastSoundTime = -Infinity;
+let nextPartySound = 0;
+const partySounds = [
+  { wave: 'triangle', notes: [[0, 650], [.08, 1050]], length: .16, gain: .045, glide: true },
+  { wave: 'square', notes: [[0, 392], [.055, 523], [.11, 784]], length: .22, gain: .026 },
+  { wave: 'sine', notes: [[0, 1010], [.13, 290]], length: .19, gain: .055, glide: true }
+];
+const partyColors = ['#e45cff', '#44dfec', '#fbdd5b', '#ff759d', '#9eff78'];
+const laserColors = ['#e45cff', '#44dfec', '#fbdd5b', '#ff759d', '#c787ff'];
+const reducedPartyMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function playPartyEffect(event) {
+  const control = event.target.closest('button, a[href], summary, input');
+  if (!partyToggle.checked || !control) return;
+
+  playPartySound();
+  if (reducedPartyMotion.matches || typeof Element.prototype.animate !== 'function') return;
+
+  const bounds = control.getBoundingClientRect();
+  const x = event.detail ? event.clientX : bounds.left + bounds.width / 2;
+  const y = event.detail ? event.clientY : bounds.top + bounds.height / 2;
+  const burst = document.createElement('div');
+  burst.className = 'party-burst';
+  burst.setAttribute('aria-hidden', 'true');
+  burst.style.setProperty('--x', x + 'px');
+  burst.style.setProperty('--y', y + 'px');
+  const parent = portfolioSettings.open && portfolioSettings.contains(control)
+    ? portfolioSettings
+    : document.body;
+  parent.append(burst);
+
+  const animations = [];
+  for (let index = 0; index < 18; index += 1) {
+    const particle = document.createElement('span');
+    const laser = index < 5;
+    particle.className = laser ? 'party-particle laser' : 'party-particle';
+    const colors = laser ? laserColors : partyColors;
+    particle.style.setProperty('--particle-color', colors[index % colors.length]);
+    burst.append(particle);
+
+    const angle = index * 2.4 + Math.random() * .9;
+    const distance = 38 + Math.random() * 76;
+    const dx = Math.cos(angle) * distance;
+    const dy = Math.sin(angle) * distance;
+    const rotation = angle * 180 / Math.PI;
+    animations.push(particle.animate([
+      { transform: 'translate(0, 0) rotate(' + rotation + 'deg) scale(.45)', opacity: 1 },
+      {
+        transform: 'translate(' + dx + 'px, ' + dy + 'px) rotate(' + (laser ? rotation : rotation + 85) + 'deg)',
+        opacity: 0
+      }
+    ], { duration: laser ? 320 : 520, easing: 'cubic-bezier(.15,.65,.35,1)' }));
+  }
+
+  Promise.allSettled(animations.map(animation => animation.finished)).then(() => burst.remove());
+}
+
+function playPartySound() {
+  const Audio = window.AudioContext || window.webkitAudioContext;
+  if (!Audio || performance.now() - lastSoundTime < 125) return;
+  lastSoundTime = performance.now();
+  try {
+    partyAudio ??= new Audio();
+    if (partyAudio.state === 'suspended') partyAudio.resume().catch(() => {});
+    const now = partyAudio.currentTime;
+    const tone = partyAudio.createOscillator();
+    const volume = partyAudio.createGain();
+    const sound = partySounds[nextPartySound];
+    nextPartySound = (nextPartySound + 1) % partySounds.length;
+    tone.type = sound.wave;
+    const [first, ...later] = sound.notes;
+    tone.frequency.setValueAtTime(first[1], now + first[0]);
+    for (const [offset, frequency] of later) {
+      if (sound.glide) tone.frequency.exponentialRampToValueAtTime(frequency, now + offset);
+      else tone.frequency.setValueAtTime(frequency, now + offset);
+    }
+    volume.gain.setValueAtTime(sound.gain, now);
+    volume.gain.exponentialRampToValueAtTime(.001, now + sound.length - .01);
+    tone.connect(volume);
+    volume.connect(partyAudio.destination);
+    tone.onended = () => {
+      tone.disconnect();
+      volume.disconnect();
+    };
+    tone.start(now);
+    tone.stop(now + sound.length);
+  } catch {
+    // Visual effects remain available if the browser blocks audio.
+  }
+}
+</script>
+<a class="floating-home" href="#" aria-label="MB, back to top" hidden>MB<span class="floating-home-arrow" aria-hidden="true">↑</span></a>
+<script>
+  if ('IntersectionObserver' in window) {
+    const hero = document.querySelector('.hero');
+    const floatingHome = document.querySelector('.floating-home');
+
+    floatingHome.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+
+      document.querySelector('.brand').focus({ preventScroll: true });
+      if (location.hash) {
+        history.replaceState(history.state, '', location.pathname + location.search);
+      }
+      requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    });
+
+    new IntersectionObserver(([entry]) => {
+      floatingHome.hidden = entry.isIntersecting || entry.boundingClientRect.bottom > 0;
+    }).observe(hero);
+  }
+</script>
+</body></html>
