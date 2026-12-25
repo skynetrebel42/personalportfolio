@@ -318,7 +318,55 @@
 
   .floating-home[hidden] { display: none; }
 </style>
-</head><body><a class="skip" href="#main">Skip to content</a><nav aria-label="Main navigation"><a class="brand" href="#">Minh Bui<span>.</span></a><div class="navlinks"><a href="#work" class="nav-item nav-work"><span class="nav-wide">Selected Work</span><span class="nav-narrow">Work</span></a><a href="#research" class="nav-item">Research</a><a href="#about" class="nav-item">About</a></div></nav><main id="main"><header class="hero"><div><div class="eyebrow"><span class="dot"></span> Applied AI · Psychological science</div><h1>Understand people.<br>Question systems.<br><em>Build useful solutions.</em></h1><p class="intro">I'm Minh, a UC Irvine student building with AI at the intersection of psychology, research, and community needs. I turn messy questions into practical tools, with evidence to guide the work and people to give it purpose.</p><div class="actions"><a class="button" href="#work">Explore my work</a><a class="textlink" href="#research">My approach research</a></div></div><div class="hero-art" role="img" aria-label="Overlapping fields of people, evidence, and tools represent the intersection of Minh's work"><svg viewBox="0 0 440 465" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#cdd5c1" stroke-width=".5"/></pattern></defs><rect width="440" height="465" fill="url(#grid)"/><circle cx="169" cy="192" r="105" fill="#dae79f" fill-opacity=".6" stroke="#77905d"/><circle cx="270" cy="192" r="105" fill="#d3dfcc" fill-opacity=".5" stroke="#77905d"/><circle cx="220" cy="279" r="105" fill="#cedbbd" fill-opacity=".5" stroke="#77905d"/><g font-family="Georgia,serif" font-size="23" fill="#193e34"><text x="106" y="182">People</text><text x="267" y="182">Evidence</text><text x="196" y="329">Tools</text></g><circle cx="220" cy="223" r="9" fill="#c55a35"/><path d="M220 213V192M220 233V254M210 223H189M230 223H251" stroke="#c55a35"/><text x="220" y="55" text-anchor="middle" fill="#627258" font-family="monospace" font-size="10" letter-spacing="2">A PRACTICE AT THE INTERSECTION</text></svg><div class="art-caption"><span>SCIENCE &amp; SOUL.</span><span>01 / MB</span></div></div></header><div class="strip"><span>Psychological Science + Sociology <b>/ UC Irvine</b></span><span>Product discovery</span><span>AI-assisted implementation</span><span>Research & evaluation</span></div>
+<style>
+nav.mobile-section-bar { display: none; }
+
+@media (max-width: 620px) {
+  html { scroll-padding-top: 62px; }
+  nav.mobile-section-bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: env(safe-area-inset-top) 12px 0;
+    border-bottom: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .mobile-section-bar a {
+    display: grid;
+    place-items: center;
+    position: relative;
+    min-height: 48px;
+    font-size: .875rem;
+    text-align: center;
+    text-decoration: none;
+  }
+  .mobile-section-bar a:focus-visible { outline-offset: -4px; }
+  .mobile-section-bar a[aria-current="location"] { font-weight: 700; }
+  .mobile-section-bar a[aria-current="location"]::after {
+    position: absolute;
+    bottom: 7px;
+    inset-inline: 20%;
+    height: 2px;
+    background: var(--orange);
+    content: "";
+  }
+  .floating-home { display: none; }
+}
+</style>
+</head><body><a class="skip" href="#main">Skip to content</a><nav aria-label="Main navigation"><a class="brand" href="#">Minh Bui<span>.</span></a><div class="navlinks"><a href="#work" class="nav-item nav-work"><span class="nav-wide">Selected Work</span><span class="nav-narrow">Work</span></a><a href="#research" class="nav-item">Research</a><a href="#about" class="nav-item">About</a></div></nav><main id="main"><header class="hero"><div><div class="eyebrow"><span class="dot"></span> Applied AI · Psychological science</div><h1>Understand people.<br>Question systems.<br><em>Build useful solutions.</em></h1><p class="intro">I'm Minh, a UC Irvine student building with AI at the intersection of psychology, research, and community needs. I turn messy questions into practical tools, with evidence to guide the work and people to give it purpose.</p><div class="actions"><a class="button" href="#work">Explore my work</a><a class="textlink" href="#research">My approach research</a></div></div><div class="hero-art" role="img" aria-label="Overlapping fields of people, evidence, and tools represent the intersection of Minh's work"><svg viewBox="0 0 440 465" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#cdd5c1" stroke-width=".5"/></pattern></defs><rect width="440" height="465" fill="url(#grid)"/><circle cx="169" cy="192" r="105" fill="#dae79f" fill-opacity=".6" stroke="#77905d"/><circle cx="270" cy="192" r="105" fill="#d3dfcc" fill-opacity=".5" stroke="#77905d"/><circle cx="220" cy="279" r="105" fill="#cedbbd" fill-opacity=".5" stroke="#77905d"/><g font-family="Georgia,serif" font-size="23" fill="#193e34"><text x="106" y="182">People</text><text x="267" y="182">Evidence</text><text x="196" y="329">Tools</text></g><circle cx="220" cy="223" r="9" fill="#c55a35"/><path d="M220 213V192M220 233V254M210 223H189M230 223H251" stroke="#c55a35"/><text x="220" y="55" text-anchor="middle" fill="#627258" font-family="monospace" font-size="10" letter-spacing="2">A PRACTICE AT THE INTERSECTION</text></svg><div class="art-caption"><span>SCIENCE &amp; SOUL.</span><span>01 / MB</span></div></div></header>
+<nav class="mobile-section-bar" aria-label="Section shortcuts">
+  <a href="#work">Work</a>
+  <a href="#research">Research</a>
+  <a href="#about">About</a>
+  <a href="#" aria-label="Back to top">Top ↑</a>
+</nav>
+<div class="strip"><span>Psychological Science + Sociology <b>/ UC Irvine</b></span><span>Product discovery</span><span>AI-assisted implementation</span><span>Research & evaluation</span></div>
 
 <section id="work">
   <div class="section-head work-heading"><h2>Selected work</h2></div>
@@ -662,6 +710,53 @@ function playPartySound() {
     new IntersectionObserver(([entry]) => {
       floatingHome.hidden = entry.isIntersecting || entry.boundingClientRect.bottom > 0;
     }).observe(hero);
+  }
+</script>
+<script>
+  {
+    const sectionBar = document.querySelector('.mobile-section-bar');
+    const phoneLayout = matchMedia('(max-width: 620px)');
+    const sections = [...sectionBar.querySelectorAll('a[href^="#"]:not([href="#"])')]
+      .map(link => ({ link, section: document.getElementById(link.hash.slice(1)) }));
+    let activeLink = null;
+    let scheduled = false;
+
+    function updateSection() {
+      scheduled = false;
+      if (!phoneLayout.matches) return;
+
+      const barBottom = sectionBar.getBoundingClientRect().bottom;
+      let nextLink = null;
+      for (const {link, section} of sections) {
+        if (section.getBoundingClientRect().top <= barBottom + 20) nextLink = link;
+      }
+      if (nextLink === activeLink) return;
+
+      activeLink?.removeAttribute('aria-current');
+      nextLink?.setAttribute('aria-current', 'location');
+      activeLink = nextLink;
+    }
+
+    function requestSectionUpdate() {
+      if (!scheduled && phoneLayout.matches) {
+        scheduled = true;
+        requestAnimationFrame(updateSection);
+      }
+    }
+
+    addEventListener('scroll', requestSectionUpdate, { passive: true });
+    addEventListener('resize', requestSectionUpdate);
+    addEventListener('pageshow', requestSectionUpdate);
+
+    sectionBar.querySelector('a[href="#"]').addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      document.querySelector('.brand').focus({ preventScroll: true });
+      if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+      requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    });
+
+    requestSectionUpdate();
   }
 </script>
 </body></html>
